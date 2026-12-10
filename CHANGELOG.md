@@ -1,5 +1,12 @@
 # @vante/ui
 
+## 0.1.2
+
+### Patch Changes
+
+- DescriptionList, StepList, IconList e LogoGrid não quebram mais com a lista vazia
+  ou ausente: `items`, `steps` e `logos` passam a ser opcionais, com `[]` como padrão.
+
 ## 0.1.1
 
 ### Patch Changes

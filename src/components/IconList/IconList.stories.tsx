@@ -43,3 +43,12 @@ export const OneColumn = meta.story({
   name: "Uma coluna",
   args: { columns: 1, style: { maxWidth: 360 } },
 });
+
+/** Sem itens: renderiza a lista vazia, sem erro. */
+export const Empty = meta.story({
+  name: "Vazio",
+  args: { items: [], columns: 2 },
+  play: async ({ canvas }) => {
+    await expect(canvas.queryAllByRole("listitem")).toHaveLength(0);
+  },
+});

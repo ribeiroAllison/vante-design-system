@@ -4,11 +4,11 @@ import styles from "./StepList.module.css";
 
 export interface StepListProps extends OlHTMLAttributes<HTMLOListElement> {
   /** Conteúdo de cada passo, na ordem. */
-  steps: ReactNode[];
+  steps?: ReactNode[];
 }
 
 /** Passos numerados com marcadores Lime ligados por uma linha vertical. */
-export function StepList({ steps, className, ...rest }: StepListProps) {
+export function StepList({ steps = [], className, ...rest }: StepListProps) {
   return (
     <ol className={cx(styles.list, className)} {...rest}>
       {steps.map((step, index) => (

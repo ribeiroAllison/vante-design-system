@@ -35,3 +35,12 @@ export const OnTeal = meta.story({
     </div>
   ),
 });
+
+/** Sem passos: renderiza a lista vazia, sem erro. */
+export const Empty = meta.story({
+  name: "Vazio",
+  args: { steps: [] },
+  play: async ({ canvas }) => {
+    await expect(canvas.queryAllByRole("listitem")).toHaveLength(0);
+  },
+});

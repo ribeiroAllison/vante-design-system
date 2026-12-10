@@ -28,3 +28,13 @@ export const OnTeal = meta.story({
     </div>
   ),
 });
+
+/** Sem itens (ex.: todos apagados no editor): renderiza a lista vazia, sem erro. */
+export const Empty = meta.story({
+  name: "Vazio",
+  args: { items: [] },
+  play: async ({ canvasElement }) => {
+    await expect(canvasElement.querySelector("dl")).toBeInTheDocument();
+    await expect(canvasElement.querySelectorAll("dt")).toHaveLength(0);
+  },
+});

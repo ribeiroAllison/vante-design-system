@@ -10,13 +10,13 @@ export interface LogoGridItem {
 }
 
 export interface LogoGridProps extends HTMLAttributes<HTMLUListElement> {
-  logos: LogoGridItem[];
+  logos?: LogoGridItem[];
   /** Colunas no desktop. Uma coluna no mobile. */
   columns?: 2 | 3 | 4 | 5 | 6;
 }
 
 /** Grade de logos de parceiros ou clientes. */
-export function LogoGrid({ logos, columns = 2, className, style, ...rest }: LogoGridProps) {
+export function LogoGrid({ logos = [], columns = 2, className, style, ...rest }: LogoGridProps) {
   return (
     <ul
       className={cx(styles.grid, className)}

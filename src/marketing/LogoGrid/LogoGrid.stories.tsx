@@ -30,3 +30,12 @@ export const WithLinks = meta.story({
   },
   decorators: [(Story) => <div data-vante-surface="teal-dark" style={{ padding: 32 }}><Story /></div>],
 });
+
+/** Sem logos: renderiza a grade vazia, sem erro. */
+export const Empty = meta.story({
+  name: "Vazio",
+  args: { logos: [] },
+  play: async ({ canvas }) => {
+    await expect(canvas.queryAllByRole("img")).toHaveLength(0);
+  },
+});

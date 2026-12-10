@@ -8,7 +8,7 @@ export interface IconListItem {
 }
 
 export interface IconListProps extends HTMLAttributes<HTMLUListElement> {
-  items: IconListItem[];
+  items?: IconListItem[];
   /** Número de colunas (a lista preenche coluna por coluna). Uma coluna no mobile. */
   columns?: 1 | 2 | 3;
   /** Lista ordenada (<ol>) ou não (<ul>). */
@@ -16,9 +16,9 @@ export interface IconListProps extends HTMLAttributes<HTMLUListElement> {
 }
 
 /** Lista com ícone e rótulo, separada por divisórias. */
-export function IconList({ items, columns = 1, ordered = false, className, style, ...rest }: IconListProps) {
+export function IconList({ items = [], columns = 1, ordered = false, className, style, ...rest }: IconListProps) {
   const Tag = ordered ? "ol" : "ul";
-  const rows = Math.ceil(items.length / columns);
+  const rows = Math.max(1, Math.ceil(items.length / columns));
   return (
     <Tag
       className={cx(styles.list, className)}

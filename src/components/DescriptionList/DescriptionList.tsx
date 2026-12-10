@@ -8,11 +8,12 @@ export interface DescriptionListItem {
 }
 
 export interface DescriptionListProps extends HTMLAttributes<HTMLDListElement> {
-  items: DescriptionListItem[];
+  /** Itens da lista. Vazia: renderiza a lista sem itens. */
+  items?: DescriptionListItem[];
 }
 
 /** Lista de termo + descrição separados por divisórias finas. */
-export function DescriptionList({ items, className, ...rest }: DescriptionListProps) {
+export function DescriptionList({ items = [], className, ...rest }: DescriptionListProps) {
   return (
     <dl className={cx(styles.list, className)} {...rest}>
       {items.map((item, index) => (
