@@ -1,0 +1,72 @@
+import { Meta } from "@storybook/addon-docs/blocks";
+
+<Meta title="Introdução" />
+
+# Vante UI
+
+Biblioteca de componentes React da **Vante**, empresa do Peers Group.
+Os tokens seguem os mockups de página (que têm precedência) e o **Vante Brand Book v2.1** (nov 2026).
+
+## Instalação
+
+```bash
+npm install @vante/ui
+```
+
+O pacote é publicado no feed npm privado do Azure Artifacts. Configure o `.npmrc` do projeto
+conforme o README do repositório.
+
+## Uso
+
+Importe o CSS uma vez, na raiz da aplicação (`main.tsx` no Vite, `app/layout.tsx` no Next.js):
+
+```tsx
+import "@vante/ui/styles.css";
+import { Button } from "@vante/ui";
+
+export function Exemplo() {
+  return <Button>Fale conosco</Button>;
+}
+```
+
+## Pontos de entrada
+
+| Import | Conteúdo | Para |
+| --- | --- | --- |
+| `@vante/ui` | Button, tipografia, Logo, layout, formulário, Card, listas, Callout | Sites e sistemas |
+| `@vante/ui/marketing` | SiteHeader, SiteFooter, Hero, OfferCard, FeatureCard, CaseCard, Panel, LogoGrid, Tagline | Sites institucionais |
+| `@vante/ui/icons` | Ícones da Vante (traço + ponto Lime) | Todos |
+| `@vante/ui/graphics` | Ponto de Convergência, Trajetórias | Todos |
+| `@vante/ui/styles.css` | CSS de tudo acima, incluindo os tokens | Importar uma vez |
+| `@vante/ui/tokens.css` | Só as variáveis CSS | Quem não usa React |
+
+Com Next.js, use `asChild` para aplicar o estilo ao `<Link>`:
+
+```tsx
+<Button asChild>
+  <Link href="/contato">Fale conosco</Link>
+</Button>
+```
+
+## Superfícies
+
+A marca alterna páginas brancas, Teal e fotográficas. Marque o container com
+`data-vante-surface` e os componentes ajustam as cores sozinhos: textos, eyebrows,
+divisórias, botões de contorno e grafismos (Deep Teal no claro, Lime no Teal).
+
+```tsx
+<section data-vante-surface="teal">
+  <Eyebrow>Fale conosco</Eyebrow>          {/* vira Lime */}
+  <Button variant="outline">Ver mais</Button> {/* contorno claro */}
+</section>
+```
+
+Valores: `light` (padrão), `subtle` (cinza), `teal`, `teal-dark`, `lime`.
+O componente `Section` já aplica o atributo: `<Section surface="teal">`.
+
+## Fonte
+
+A **TG Haido Grotesk** tem licença comercial e não vem no pacote. Enquanto ela não estiver
+disponível, os componentes usam **Manrope** (como nos mockups). Dados e eyebrows usam **IBM Plex Mono**.
+Carregue as duas no projeto, por exemplo com `next/font/google` ou com os pacotes
+`@fontsource-variable/manrope` e `@fontsource/ibm-plex-mono`.

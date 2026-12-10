@@ -1,0 +1,22 @@
+.callout {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--vante-space-4) var(--vante-space-12);
+  box-sizing: border-box;
+  border-radius: var(--vante-radius-md);
+  padding: clamp(24px, 3vw, 36px) clamp(24px, 4vw, 48px);
+  background-color: var(--vante-color-bg);
+  color: var(--vante-color-text);
+}
+.label {
+  flex: 0 0 auto;
+  font-weight: var(--vante-font-weight-medium);
+}
+.text {
+  flex: 1 1 480px;
+  margin: 0;
+  font-size: var(--vante-font-size-xl);
+  line-height: 1.5;
+  font-weight: var(--vante-font-weight-medium);
+}

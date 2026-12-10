@@ -1,0 +1,12 @@
+.logo {
+  display: block;
+  aspect-ratio: 1128 / 331;
+  background-color: var(--vante-logo-color, currentColor);
+  -webkit-mask: var(--vante-logo-src) center / contain no-repeat;
+  mask: var(--vante-logo-src) center / contain no-repeat;
+}
+
+.white { --vante-logo-color: var(--vante-white); }
+.teal { --vante-logo-color: var(--vante-teal); }
+.teal-dark { --vante-logo-color: var(--vante-teal-dark); }
+.auto { --vante-logo-color: var(--vante-color-text-heading); }

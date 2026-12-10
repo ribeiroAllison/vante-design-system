@@ -1,0 +1,24 @@
+.graphic {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+  color: var(--vante-color-graphic);
+}
+.contained {
+  overflow: hidden;
+}
+.coordinates {
+  font-family: var(--vante-font-mono);
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  fill: currentColor;
+}
+@media (max-width: 760px) {
+  .hideOnMobile {
+    display: none;
+  }
+}

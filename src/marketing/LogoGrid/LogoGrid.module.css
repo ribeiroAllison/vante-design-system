@@ -1,0 +1,28 @@
+.grid {
+  display: grid;
+  gap: var(--vante-space-5);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 150px;
+  padding: var(--vante-space-4);
+}
+.logo {
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+}
+@media (max-width: 760px) {
+  .grid {
+    grid-template-columns: 1fr !important;
+  }
+  .cell {
+    min-height: 96px;
+  }
+}

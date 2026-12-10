@@ -1,0 +1,124 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--vante-space-3);
+  box-sizing: border-box;
+  border: var(--vante-stroke-soft) solid transparent;
+  border-radius: var(--vante-radius-md);
+  background: transparent;
+  font-family: inherit;
+  font-weight: var(--vante-font-weight-semibold);
+  line-height: 1;
+  white-space: nowrap;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    background-color var(--vante-duration-base) var(--vante-ease),
+    border-color var(--vante-duration-base) var(--vante-ease),
+    color var(--vante-duration-base) var(--vante-ease);
+}
+
+.button:focus-visible {
+  outline: var(--vante-stroke-main) solid var(--vante-color-focus);
+  outline-offset: 2px;
+}
+
+.button:disabled,
+.button[aria-disabled="true"] {
+  cursor: not-allowed;
+  opacity: 0.48;
+}
+
+/* Tamanhos (mockup: CTA 48px/15px, "Leia mais" 40px/14px) */
+.sm {
+  min-height: 40px;
+  padding: 0 18px;
+  font-size: 14px;
+  gap: 10px;
+}
+.md {
+  min-height: 48px;
+  padding: 0 var(--vante-space-6);
+  font-size: var(--vante-font-size-md);
+}
+.lg {
+  min-height: 56px;
+  padding: 0 var(--vante-space-8);
+  font-size: var(--vante-font-size-lg);
+}
+
+/* Variantes */
+.primary {
+  background-color: var(--vante-color-accent);
+  color: var(--vante-color-on-accent);
+}
+.primary:hover:not(:disabled, [aria-disabled="true"]) {
+  background-color: color-mix(in srgb, var(--vante-color-accent) 86%, var(--vante-teal-dark));
+}
+
+.solid {
+  background-color: var(--vante-color-solid);
+  color: var(--vante-color-on-solid);
+}
+.solid:hover:not(:disabled, [aria-disabled="true"]) {
+  background-color: var(--vante-color-solid-hover);
+}
+
+.outline {
+  border-color: var(--vante-color-outline);
+  color: var(--vante-color-text-heading);
+}
+.outline:hover:not(:disabled, [aria-disabled="true"]) {
+  border-color: var(--vante-color-text-heading);
+  background-color: color-mix(in srgb, var(--vante-color-text-heading) 8%, transparent);
+}
+
+.ghost {
+  padding-inline: var(--vante-space-2);
+  color: var(--vante-color-link);
+}
+.ghost:hover:not(:disabled, [aria-disabled="true"]) {
+  color: var(--vante-color-link-hover);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+.icon {
+  display: inline-flex;
+  flex-shrink: 0;
+}
+
+.arrow {
+  display: inline-block;
+  transition: transform var(--vante-duration-base) var(--vante-ease);
+}
+.button:hover .arrow,
+a:hover > .button .arrow {
+  transform: translateX(3px);
+}
+
+.spinner {
+  width: 1em;
+  height: 1em;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: var(--vante-radius-full);
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spinner {
+    animation-duration: 2s;
+  }
+}

@@ -1,0 +1,70 @@
+import { Meta, ColorPalette, ColorItem } from "@storybook/addon-docs/blocks";
+
+<Meta title="Tokens/Cores" />
+
+# Cores
+
+Deep Teal, Lime e branco puro são os protagonistas; o Peers Neue Blue 02 é a cor institucional
+do grupo (Brand Book §04).
+
+## Paleta
+
+<ColorPalette>
+  <ColorItem
+    title="Deep Teal"
+    subtitle="--vante-teal · fundos, títulos, blocos"
+    colors={{ "Deep Teal": "#004E54" }}
+  />
+  <ColorItem
+    title="Deep Teal Dark"
+    subtitle="--vante-teal-dark · profundidade"
+    colors={{ "Deep Teal Dark": "#023539" }}
+  />
+  <ColorItem
+    title="Lime"
+    subtitle="--vante-lime · acento, até 15% da área"
+    colors={{ Lime: "#E1FF00" }}
+  />
+  <ColorItem
+    title="Branco puro"
+    subtitle="--vante-white · fundo editorial, respiro"
+    colors={{ Branco: "#FFFFFF" }}
+  />
+  <ColorItem
+    title="Peers Neue Blue"
+    subtitle="--peers-blue-02 / 03 / 04"
+    colors={{ "02": "#677185", "03": "#99A1AE", "04": "#CCD0D6" }}
+  />
+</ColorPalette>
+
+## Tokens semânticos
+
+Componentes usam apenas os tokens semânticos. Eles mudam conforme `data-vante-surface`
+(`light`, `subtle`, `teal`, `teal-dark`, `lime`):
+
+| Token | Branco / Cinza | Teal / Teal Dark | Lime |
+| --- | --- | --- | --- |
+| `--vante-color-bg` | Branco / `#F5F6F8` | Deep Teal / Deep Teal Dark | Lime |
+| `--vante-color-text` | Deep Teal Dark | Branco | Deep Teal Dark |
+| `--vante-color-text-heading` | Deep Teal | Branco | Deep Teal Dark |
+| `--vante-color-text-muted` | Neue Blue 02 | Neue Blue 04 | Deep Teal Dark |
+| `--vante-color-eyebrow` | Neue Blue 02 | Lime | Deep Teal Dark |
+| `--vante-color-divider` | Neue Blue 04 | Branco 20% | Teal Dark 20% |
+| `--vante-color-accent` (botão primário) | Lime | Lime | Deep Teal Dark |
+| `--vante-color-solid` | Deep Teal | Branco | Deep Teal Dark |
+| `--vante-color-outline` | Deep Teal | Branco 70% | Deep Teal Dark |
+| `--vante-color-graphic` | Deep Teal | Lime | Deep Teal Dark |
+| `--vante-color-focus` | Deep Teal | Lime | Deep Teal Dark |
+
+## Regras de contraste
+
+Os mockups de página têm precedência sobre o brand book. Exceções adotadas a partir da Home:
+botão Lime sobre fundo claro, fundo cinza `#F5F6F8` e Neue Blue 04 como texto de apoio sobre Teal.
+
+Regras do brand book (§05) que continuam valendo:
+
+- **Nunca** texto ou linhas finas em Lime sobre fundo claro (grafismos viram Deep Teal no claro).
+- **Nunca** Neue Blue 02 ou 03 como texto sobre Deep Teal.
+- **Nunca** Neue Blue 03 como cor de texto.
+- Texto Deep Teal Dark sobre superfície Lime é uma exceção permitida para destaque.
+- Mínimo WCAG AA: 4,5:1 para texto comum e 3:1 para texto grande.

@@ -1,0 +1,61 @@
+# Pipeline da @vante/ui
+# - Em todo PR: typecheck, testes das stories (incluindo acessibilidade) e build.
+# - Na main: publica no feed do Azure Artifacts quando houver versão nova.
+#
+# Antes de usar: troque <FEED> pelo nome do feed e dê permissão de
+# "Contributor" no feed para o "Project Collection Build Service".
+
+trigger:
+  branches:
+    include: [main]
+
+pr:
+  branches:
+    include: [main]
+
+pool:
+  vmImage: ubuntu-latest
+
+variables:
+  npm_config_cache: $(Pipeline.Workspace)/.npm
+
+steps:
+  - task: NodeTool@0
+    inputs:
+      versionSpec: "24.x"
+
+  - task: Cache@2
+    inputs:
+      key: 'npm | "$(Agent.OS)" | package-lock.json'
+      path: $(npm_config_cache)
+
+  - task: npmAuthenticate@0
+    inputs:
+      workingFile: .npmrc
+
+  - script: npm ci
+    displayName: Instalar dependências
+
+  - script: npx playwright install --with-deps chromium
+    displayName: Instalar Chromium para os testes
+
+  - script: npm run typecheck
+    displayName: Typecheck
+
+  - script: npm test
+    displayName: Testes das stories
+
+  - script: npm run build
+    displayName: Build da biblioteca
+
+  # Só publica quando a versão do package.json ainda não existe no feed.
+  # A versão é gerada antes, num PR de release (npm run version).
+  - script: |
+      LOCAL=$(node -p "require('./package.json').version")
+      if npm view @vante/ui@$LOCAL version >/dev/null 2>&1; then
+        echo "Versão $LOCAL já publicada, nada a fazer."
+      else
+        npm publish
+      fi
+    displayName: Publicar no Azure Artifacts
+    condition: and(succeeded(), eq(variables['Build.SourceBranch'], 'refs/heads/main'))

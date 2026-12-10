@@ -1,0 +1,19 @@
+.header {
+  display: flex;
+  align-items: center;
+  gap: var(--vante-space-4);
+  min-height: 56px;
+  padding-bottom: var(--vante-space-5);
+  border-bottom: var(--vante-stroke-main) solid var(--vante-color-text-heading);
+  color: var(--vante-color-text-heading);
+}
+.body {
+  font-size: var(--vante-font-size-body);
+  line-height: 1.6;
+}
+.body > p {
+  margin: 0;
+}
+.body > p + p {
+  margin-top: 14px;
+}

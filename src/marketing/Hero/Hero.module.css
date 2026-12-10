@@ -1,0 +1,42 @@
+.hero {
+  position: relative;
+  overflow: hidden;
+  min-height: 720px;
+  background-color: var(--vante-teal);
+  background-position: center;
+  background-size: cover;
+}
+.content {
+  position: relative;
+}
+.text {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 496px;
+}
+.title {
+  max-width: 13em;
+}
+.description {
+  max-width: 900px;
+  margin: var(--vante-space-7) 0 0;
+  font-size: var(--vante-font-size-xl);
+  line-height: 1.5;
+  color: rgb(255 255 255 / 0.9);
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--vante-space-4);
+  margin-top: var(--vante-space-16);
+}
+@media (max-width: 760px) {
+  .hero {
+    min-height: 0;
+    padding: var(--vante-space-24) 0 var(--vante-space-16);
+  }
+  .text {
+    min-height: 0;
+  }
+}

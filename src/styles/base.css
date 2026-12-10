@@ -1,0 +1,19 @@
+/*
+ * Base mínima: fonte e cores da marca no documento.
+ * Não é um reset agressivo, para não brigar com o CSS dos projetos.
+ */
+:root {
+  font: var(--vante-text-body);
+  color: var(--vante-color-text);
+  background-color: var(--vante-color-bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --vante-duration-fast: 0ms;
+    --vante-duration-base: 0ms;
+    --vante-duration-slow: 0ms;
+  }
+}

@@ -1,0 +1,8 @@
+node_modules
+dist
+storybook-static
+coverage
+*.log
+.DS_Store
+# Brand book fica fora do repositório (arquivo grande, documento de trabalho)
+*.pdf

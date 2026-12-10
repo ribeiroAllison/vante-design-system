@@ -1,0 +1,17 @@
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--vante-space-4) var(--vante-space-6);
+  min-height: 150px;
+  margin-bottom: var(--vante-space-3);
+}
+.illustration {
+  flex: none;
+  display: block;
+  height: auto;
+}
+.title {
+  margin-top: 10px;
+  font-size: 30px;
+}

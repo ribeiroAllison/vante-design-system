@@ -1,0 +1,20 @@
+.list {
+  margin: 0;
+}
+.item {
+  padding: 18px 0;
+  border-top: var(--vante-stroke-soft) solid var(--vante-color-divider);
+}
+.term {
+  margin: 0;
+  font-size: var(--vante-font-size-lg);
+  font-weight: var(--vante-font-weight-bold);
+  line-height: 1.4;
+  color: var(--vante-color-text-heading);
+}
+.description {
+  margin: 4px 0 0;
+  font-size: var(--vante-font-size-body);
+  line-height: 1.55;
+  color: var(--vante-color-text-muted);
+}

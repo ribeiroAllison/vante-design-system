@@ -1,0 +1,65 @@
+/* Eyebrow: rótulo mono acima dos títulos (mockup: .k) */
+.eyebrow {
+  margin: 0;
+  font-family: var(--vante-font-mono);
+  font-size: var(--vante-font-size-sm);
+  font-weight: var(--vante-font-weight-regular);
+  line-height: 1.3;
+  letter-spacing: var(--vante-letter-spacing-mono);
+  text-transform: uppercase;
+  color: var(--vante-color-eyebrow);
+}
+
+/* Heading */
+.heading {
+  margin: 0;
+  color: var(--vante-color-text-heading);
+  text-wrap: balance;
+}
+
+/* display: semibold, caixa alta, espaçado (mockup: .dp) */
+.display {
+  font-weight: var(--vante-font-weight-semibold);
+  text-transform: uppercase;
+  letter-spacing: var(--vante-letter-spacing-display);
+  line-height: 1.1;
+}
+
+/* statement: extra-bold, caixa alta, compacto, com trecho em peso fino (mockup: .xd) */
+.statement {
+  font-weight: var(--vante-font-weight-extrabold);
+  text-transform: uppercase;
+  letter-spacing: var(--vante-letter-spacing-tight);
+  line-height: 1.04;
+}
+
+/* title: título de card em caixa normal */
+.title {
+  font-weight: var(--vante-font-weight-bold);
+  line-height: 1.2;
+}
+
+.light {
+  font-weight: var(--vante-font-weight-light);
+}
+
+.size-xs { font-size: var(--vante-font-size-xl); }
+.size-sm { font-size: var(--vante-font-size-3xl); }
+.size-md { font-size: var(--vante-font-size-display-sm); }
+.size-lg { font-size: var(--vante-font-size-display-md); }
+.size-xl { font-size: var(--vante-font-size-display-lg); }
+
+/* Text */
+.text {
+  margin: 0;
+  color: var(--vante-color-text);
+  text-wrap: pretty;
+}
+.text-sm { font-size: var(--vante-font-size-md); line-height: 1.6; }
+.text-md { font-size: var(--vante-font-size-body); line-height: 1.55; }
+.text-lg { font-size: var(--vante-font-size-lg); line-height: 1.6; }
+.text-xl { font-size: var(--vante-font-size-xl); line-height: 1.5; }
+
+.muted { color: var(--vante-color-text-muted); }
+.strong { font-weight: var(--vante-font-weight-bold); }
+.medium { font-weight: var(--vante-font-weight-medium); }

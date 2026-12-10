@@ -1,0 +1,246 @@
+/*
+ * Vante Design Tokens
+ *
+ * Fontes, em ordem de precedência:
+ *  1. Mockups de página (01 · Home): valores exatos de tipografia, espaço, raio,
+ *     traço e cores de apoio. Vencem quando divergem do brand book.
+ *  2. Vante Brand Book v2.1 (nov 2026): paleta e nomes oficiais.
+ *
+ * Duas camadas:
+ *  - Primitivos (--vante-teal, --peers-blue-02...): valores brutos.
+ *    Não use direto nos componentes.
+ *  - Semânticos (--vante-color-text, --vante-color-action...): o que os
+ *    componentes consomem. Mudam conforme a superfície (data-vante-surface).
+ *
+ * [PROVISÓRIO] = valor ainda sem definição oficial.
+ */
+
+:root {
+  /* ------------------------------------------------------------------ */
+  /* Paleta                                                              */
+  /* ------------------------------------------------------------------ */
+  --vante-teal: #004e54;
+  --vante-teal-dark: #023539;
+  --vante-lime: #e1ff00;
+  --vante-white: #ffffff;
+  --vante-gray-50: #f5f6f8;      /* fundo de seção alternada (mockup Home) */
+  --peers-blue-02: #677185;
+  --peers-blue-03: #99a1ae;
+  --peers-blue-04: #ccd0d6;
+
+  /* Feedback [PROVISÓRIO]: não existe no brand book nem nos mockups. */
+  --vante-red: #c62828;
+
+  /* ------------------------------------------------------------------ */
+  /* Tipografia                                                          */
+  /* ------------------------------------------------------------------ */
+  /* TG Haido Grotesk tem licença comercial e não vem no pacote.
+     Manrope é a reserva web adotada nos mockups. */
+  --vante-font-sans: "TG Haido Grotesk", Manrope, "Manrope Variable", "Segoe UI", system-ui, sans-serif;
+  --vante-font-mono: "IBM Plex Mono", Consolas, ui-monospace, monospace;
+  /* Arial: materiais editáveis (PPT, Docs) */
+  --vante-font-editable: Arial, "Helvetica Neue", Helvetica, sans-serif;
+
+  --vante-font-weight-light: 300;
+  --vante-font-weight-regular: 400;
+  --vante-font-weight-medium: 500;
+  --vante-font-weight-semibold: 600;
+  --vante-font-weight-bold: 700;
+  --vante-font-weight-extrabold: 800;
+
+  /* Estilos de texto (shorthand `font`), iguais ao mockup */
+  --vante-text-display-xl: 600 56px/1.08 var(--vante-font-sans);
+  --vante-text-display-l: 600 36px/1.1 var(--vante-font-sans);
+  --vante-text-subtitle: 500 22px/1.25 var(--vante-font-sans);
+  --vante-text-label: 500 13px/1.3 var(--vante-font-sans);
+  --vante-text-body: 400 16px/1.55 var(--vante-font-sans);
+  --vante-text-caption: 400 13px/1.45 var(--vante-font-sans);
+  --vante-text-data: 400 14px/1.3 var(--vante-font-mono);
+
+  /* Tamanhos */
+  --vante-font-size-xs: 12px;
+  --vante-font-size-sm: 13px;
+  --vante-font-size-md: 15px;
+  --vante-font-size-body: 16px;
+  --vante-font-size-lg: 18px;
+  --vante-font-size-xl: 20px;
+  --vante-font-size-2xl: 22px;
+  --vante-font-size-3xl: 28px;
+  --vante-font-size-4xl: 36px;
+  /* Títulos de seção fluidos (mockup: clamp(40px, 4.6vw, 64px)) */
+  --vante-font-size-display-sm: clamp(32px, 3.6vw, 48px);
+  --vante-font-size-display-md: clamp(40px, 4.6vw, 64px);
+  --vante-font-size-display-lg: clamp(36px, 5vw, 64px);
+
+  /* Tracking */
+  --vante-letter-spacing-tight: -0.015em;   /* display extra-bold */
+  --vante-letter-spacing-display: 0.05em;   /* display semibold */
+  --vante-letter-spacing-mono: 0.08em;      /* eyebrow, dados */
+  --vante-letter-spacing-caps: 0.16em;      /* rótulos e tríade */
+
+  /* ------------------------------------------------------------------ */
+  /* Espaço, forma, traço                                                */
+  /* ------------------------------------------------------------------ */
+  --vante-space-1: 4px;
+  --vante-space-2: 8px;
+  --vante-space-3: 12px;
+  --vante-space-4: 16px;
+  --vante-space-5: 20px;
+  --vante-space-6: 24px;
+  --vante-space-7: 28px;
+  --vante-space-8: 32px;
+  --vante-space-10: 40px;
+  --vante-space-12: 48px;
+  --vante-space-14: 56px;
+  --vante-space-16: 64px;
+  --vante-space-18: 72px;
+  --vante-space-24: 96px;
+  --vante-space-28: 112px;
+
+  --vante-radius-0: 0;
+  --vante-radius-sm: 2px;
+  --vante-radius-md: 4px;
+  --vante-radius-full: 9999px;
+
+  --vante-stroke-soft: 1px;
+  --vante-stroke-main: 2px;
+  --vante-dot-size: 8px;
+
+  /* Layout */
+  --vante-container-max: 1200px;
+  --vante-container-gutter: 40px;
+  --vante-section-padding: 112px;
+
+  /* Sombra funcional para sobreposições (a marca não usa sombra decorativa) */
+  --vante-shadow-overlay: 0 8px 24px rgb(2 53 57 / 0.16);
+
+  /* Movimento */
+  --vante-ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --vante-duration-fast: 120ms;
+  --vante-duration-base: 200ms;
+  --vante-duration-slow: 400ms;
+
+  --vante-z-dropdown: 1000;
+  --vante-z-overlay: 1100;
+  --vante-z-modal: 1200;
+  --vante-z-toast: 1300;
+}
+
+@media (max-width: 760px) {
+  :root {
+    --vante-container-gutter: 20px;
+    --vante-section-padding: 72px;
+  }
+}
+
+/* ==================================================================== */
+/* Semânticos · superfícies claras: branco (padrão) e cinza             */
+/* ==================================================================== */
+:root,
+[data-vante-surface="light"],
+[data-vante-surface="subtle"] {
+  --vante-color-bg: var(--vante-white);
+  --vante-color-bg-raised: var(--vante-white);
+
+  --vante-color-text: var(--vante-teal-dark);
+  --vante-color-text-heading: var(--vante-teal);
+  --vante-color-text-muted: var(--peers-blue-02);
+  --vante-color-eyebrow: var(--peers-blue-02);
+
+  --vante-color-border: var(--peers-blue-04);
+  --vante-color-border-input: var(--peers-blue-03);
+  --vante-color-divider: var(--peers-blue-04);
+  --vante-color-divider-strong: var(--peers-blue-04);
+  --vante-color-graphic: var(--vante-teal);
+
+  /* Botão principal: Lime em qualquer superfície (mockup) */
+  --vante-color-accent: var(--vante-lime);
+  --vante-color-on-accent: var(--vante-teal-dark);
+
+  /* Botão sólido Teal (ex.: "Enviar" do formulário) */
+  --vante-color-solid: var(--vante-teal);
+  --vante-color-solid-hover: var(--vante-teal-dark);
+  --vante-color-on-solid: var(--vante-white);
+
+  /* Botão de contorno */
+  --vante-color-outline: var(--vante-teal);
+
+  --vante-color-link: var(--vante-teal);
+  --vante-color-link-hover: var(--vante-teal-dark);
+
+  --vante-color-focus: var(--vante-teal);
+  --vante-color-danger: var(--vante-red);
+}
+
+[data-vante-surface="light"],
+[data-vante-surface="subtle"] {
+  background-color: var(--vante-color-bg);
+  color: var(--vante-color-text);
+}
+
+[data-vante-surface="subtle"] {
+  --vante-color-bg: var(--vante-gray-50);
+}
+
+/* ==================================================================== */
+/* Semânticos · superfícies Teal                                        */
+/* ==================================================================== */
+[data-vante-surface="teal"],
+[data-vante-surface="teal-dark"] {
+  --vante-color-bg: var(--vante-teal);
+  --vante-color-bg-raised: var(--vante-white);
+
+  --vante-color-text: var(--vante-white);
+  --vante-color-text-heading: var(--vante-white);
+  --vante-color-text-muted: var(--peers-blue-04);
+  --vante-color-eyebrow: var(--vante-lime);
+
+  --vante-color-border: rgb(255 255 255 / 0.2);
+  --vante-color-border-input: rgb(255 255 255 / 0.7);
+  --vante-color-divider: rgb(255 255 255 / 0.2);
+  --vante-color-divider-strong: rgb(255 255 255 / 0.35);
+  --vante-color-graphic: var(--vante-lime);
+
+  --vante-color-solid: var(--vante-white);
+  --vante-color-solid-hover: var(--peers-blue-04);
+  --vante-color-on-solid: var(--vante-teal-dark);
+
+  --vante-color-outline: rgb(255 255 255 / 0.7);
+
+  --vante-color-link: var(--vante-white);
+  --vante-color-link-hover: var(--vante-lime);
+
+  --vante-color-focus: var(--vante-lime);
+
+  background-color: var(--vante-color-bg);
+  color: var(--vante-color-text);
+}
+
+[data-vante-surface="teal-dark"] {
+  --vante-color-bg: var(--vante-teal-dark);
+}
+
+/* ==================================================================== */
+/* Semânticos · superfície Lime (faixas de destaque)                    */
+/* ==================================================================== */
+[data-vante-surface="lime"] {
+  --vante-color-bg: var(--vante-lime);
+  --vante-color-text: var(--vante-teal-dark);
+  --vante-color-text-heading: var(--vante-teal-dark);
+  --vante-color-text-muted: var(--vante-teal-dark);
+  --vante-color-eyebrow: var(--vante-teal-dark);
+  --vante-color-border: var(--vante-teal-dark);
+  --vante-color-divider: rgb(2 53 57 / 0.2);
+  --vante-color-graphic: var(--vante-teal-dark);
+  --vante-color-accent: var(--vante-teal-dark);
+  --vante-color-on-accent: var(--vante-lime);
+  --vante-color-solid: var(--vante-teal-dark);
+  --vante-color-on-solid: var(--vante-white);
+  --vante-color-outline: var(--vante-teal-dark);
+  --vante-color-link: var(--vante-teal-dark);
+  --vante-color-link-hover: var(--vante-teal);
+  --vante-color-focus: var(--vante-teal-dark);
+
+  background-color: var(--vante-color-bg);
+  color: var(--vante-color-text);
+}
