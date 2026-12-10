@@ -53,6 +53,20 @@ A TG Haido Grotesk tem licença comercial e **não** vem no pacote. Carregue-a n
 (como nos mockups). Carregue também a **IBM Plex Mono** (eyebrows e dados):
 `next/font/google` no Next.js, ou `@fontsource-variable/manrope` e `@fontsource/ibm-plex-mono` no Vite.
 
+## Prova de conceito no GitHub
+
+Enquanto os recursos do Azure não existem, o projeto também está no GitHub:
+
+- **Storybook:** publicado no GitHub Pages a cada push na `main` (`.github/workflows/storybook.yml`).
+- **Pacote sem registry:** cada tag `vX.Y.Z` gera uma release com o `.tgz` do pacote
+  (`.github/workflows/release.yml`). Para instalar sem acesso ao feed do Azure:
+
+  ```bash
+  npm install https://github.com/ribeiroAllison/vante-design-system/releases/download/v0.1.1/vante-ui-0.1.1.tgz
+  ```
+
+O Azure DevOps continua sendo o destino oficial (feed `vante-packages` e pipeline).
+
 ## Desenvolver a biblioteca
 
 ```bash
