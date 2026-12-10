@@ -7,7 +7,7 @@ const meta = preview.meta({
   args: {
     href: "#ofertas",
     image: {
-      src: "/mock/oferta-digital.webp",
+      src: "mock/oferta-digital.webp",
       alt: "Profissional de costas usando um notebook, diante de uma janela ampla para o mar.",
       position: "center 55%",
     },
@@ -30,7 +30,7 @@ export const Teal = meta.story({
 export const TealDark = meta.story({
   args: {
     variant: "teal-dark",
-    image: { src: "/mock/oferta-solutions.webp", alt: "Duas pessoas subindo uma escadaria de concreto.", position: "center 60%" },
+    image: { src: "mock/oferta-solutions.webp", alt: "Duas pessoas subindo uma escadaria de concreto.", position: "center 60%" },
     eyebrow: "Quando falta capacidade",
     title: "Solutions",
     description: "Capacidade para executar, com pessoas, processos e tecnologia.",

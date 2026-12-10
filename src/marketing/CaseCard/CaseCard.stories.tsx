@@ -6,7 +6,7 @@ const meta = preview.meta({
   component: CaseCard,
   args: {
     href: "#case",
-    image: { src: "/mock/case-pricing.webp", alt: "" },
+    image: { src: "mock/case-pricing.webp", alt: "" },
     meta: "Serviços Financeiros · Legacy Modernization",
     title: "Pricing modernizado",
     description: "Entregas incrementais, com valor gerado a cada entrega.",

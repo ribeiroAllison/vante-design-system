@@ -46,7 +46,7 @@ export const WithMedia = meta.story({
     href: "#ofertas",
     media: (
       <img
-        src="/mock/oferta-digital.webp"
+        src="mock/oferta-digital.webp"
         alt="Profissional usando um notebook diante de uma janela para o mar."
         className={cardMediaClassName}
         style={{ height: 240 }}

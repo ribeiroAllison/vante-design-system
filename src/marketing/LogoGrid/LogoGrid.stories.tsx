@@ -6,8 +6,8 @@ const meta = preview.meta({
   component: LogoGrid,
   args: {
     logos: [
-      { src: "/mock/parceiro-google-cloud.png", alt: "Google Cloud" },
-      { src: "/mock/parceiro-databricks.png", alt: "Databricks" },
+      { src: "mock/parceiro-google-cloud.png", alt: "Google Cloud" },
+      { src: "mock/parceiro-databricks.png", alt: "Databricks" },
     ],
   },
 });
@@ -24,8 +24,8 @@ export const WithLinks = meta.story({
   name: "Com links",
   args: {
     logos: [
-      { src: "/mock/parceiro-google-cloud.png", alt: "Google Cloud", href: "https://cloud.google.com" },
-      { src: "/mock/parceiro-databricks.png", alt: "Databricks", href: "https://www.databricks.com" },
+      { src: "mock/parceiro-google-cloud.png", alt: "Google Cloud", href: "https://cloud.google.com" },
+      { src: "mock/parceiro-databricks.png", alt: "Databricks", href: "https://www.databricks.com" },
     ],
   },
   decorators: [(Story) => <div data-vante-surface="teal-dark" style={{ padding: 32 }}><Story /></div>],

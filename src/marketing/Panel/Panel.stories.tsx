@@ -10,7 +10,7 @@ const meta = preview.meta({
 
 export const Teal = meta.story({
   args: {
-    illustration: { src: "/mock/ilustra-peers.png", alt: "Ilustração: três pessoas diante de um painel com um organograma." },
+    illustration: { src: "mock/ilustra-peers.png", alt: "Ilustração: três pessoas diante de um painel com um organograma." },
     eyebrow: "Know-how",
     title: "Peers Group",
     children: (
@@ -27,7 +27,7 @@ export const Teal = meta.story({
 export const Outlined = meta.story({
   args: {
     variant: "outlined",
-    illustration: { src: "/mock/ilustra-codeai.png", alt: "Ilustração: esteira com blocos Lime e agentes de IA.", width: 180 },
+    illustration: { src: "mock/ilustra-codeai.png", alt: "Ilustração: esteira com blocos Lime e agentes de IA.", width: 180 },
     eyebrow: "Planejamento acelerado",
     title: "Code.ai",
     children: (

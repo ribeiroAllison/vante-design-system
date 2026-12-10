@@ -75,7 +75,7 @@ function HomePage() {
         <Hero
           title="A Vante existe para que o plano chegue ao&nbsp;destino."
           description="Resolvemos problemas de negócio com tecnologia aplicada de forma pragmática: do entendimento do problema à solução funcionando e gerando valor."
-          backgroundImage="/mock/hero-mar.webp"
+          backgroundImage="mock/hero-mar.webp"
           actions={
             <>
               <Button href="#fale-conosco">Fale conosco</Button>
@@ -130,8 +130,8 @@ function HomePage() {
             <LogoGrid
               style={{ flex: "1.4 1 520px" }}
               logos={[
-                { src: "/mock/parceiro-google-cloud.png", alt: "Google Cloud" },
-                { src: "/mock/parceiro-databricks.png", alt: "Databricks" },
+                { src: "mock/parceiro-google-cloud.png", alt: "Google Cloud" },
+                { src: "mock/parceiro-databricks.png", alt: "Databricks" },
               ]}
             />
           </div>
@@ -153,7 +153,7 @@ function HomePage() {
             <OfferCard
               href="#ofertas"
               image={{
-                src: "/mock/oferta-digital.webp",
+                src: "mock/oferta-digital.webp",
                 alt: "Profissional de costas usando um notebook com um painel de produto digital, diante de uma janela ampla para o mar.",
                 position: "center 55%",
               }}
@@ -166,7 +166,7 @@ function HomePage() {
               href="#ofertas"
               variant="teal-dark"
               image={{
-                src: "/mock/oferta-solutions.webp",
+                src: "mock/oferta-solutions.webp",
                 alt: "Duas pessoas subindo juntas uma escadaria de concreto sob céu azul.",
                 position: "center 60%",
               }}
@@ -223,7 +223,7 @@ function HomePage() {
           />
           <div style={grid(460, 32)}>
             <Panel
-              illustration={{ src: "/mock/ilustra-peers.png", alt: "Ilustração: três pessoas diante de um painel de vidro com um organograma." }}
+              illustration={{ src: "mock/ilustra-peers.png", alt: "Ilustração: três pessoas diante de um painel de vidro com um organograma." }}
               eyebrow="Know-how"
               title="Peers Group"
             >
@@ -239,7 +239,7 @@ function HomePage() {
             </Panel>
             <Panel
               variant="outlined"
-              illustration={{ src: "/mock/ilustra-codeai.png", alt: "Ilustração: esteira com blocos Lime e dois balões de agentes de IA.", width: 180 }}
+              illustration={{ src: "mock/ilustra-codeai.png", alt: "Ilustração: esteira com blocos Lime e dois balões de agentes de IA.", width: 180 }}
               eyebrow="Planejamento acelerado"
               title="Code.ai"
             >
@@ -298,21 +298,21 @@ function HomePage() {
           <div style={grid(300)}>
             <CaseCard
               href="#case"
-              image={{ src: "/mock/case-pricing.webp", alt: "" }}
+              image={{ src: "mock/case-pricing.webp", alt: "" }}
               meta="Serviços Financeiros · Legacy&nbsp;Modernization"
               title="Pricing modernizado"
               description="Entregas incrementais, com valor gerado a cada entrega."
             />
             <CaseCard
               href="#case"
-              image={{ src: "/mock/case-reputacao.webp", alt: "" }}
+              image={{ src: "mock/case-reputacao.webp", alt: "" }}
               meta="Saneamento · Digital Products"
               title="Painel executivo de reputação"
               description="Uma leitura única da reputação da empresa, para apoiar as decisões do Conselho."
             />
             <CaseCard
               href="#case"
-              image={{ src: "/mock/case-comercial.webp", alt: "" }}
+              image={{ src: "mock/case-comercial.webp", alt: "" }}
               meta="Serviços · Digital Products"
               title="Plataforma de inteligência comercial"
               description="Decisões comerciais guiadas por dados, da prospecção à força de vendas."

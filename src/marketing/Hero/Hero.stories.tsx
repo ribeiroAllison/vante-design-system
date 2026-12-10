@@ -11,7 +11,7 @@ const meta = preview.meta({
     title: "A Vante existe para que o plano chegue ao destino.",
     description:
       "Resolvemos problemas de negócio com tecnologia aplicada de forma pragmática: do entendimento do problema à solução funcionando e gerando valor.",
-    backgroundImage: "/mock/hero-mar.webp",
+    backgroundImage: "mock/hero-mar.webp",
     actions: (
       <>
         <Button href="#contato">Fale conosco</Button>
