@@ -1,3 +1,5 @@
+"use client";
+
 import { useId, useState, type HTMLAttributes, type ReactNode } from "react";
 import { cx } from "../../utils/cx";
 import { Container } from "../../components/Layout";

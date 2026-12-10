@@ -36,8 +36,6 @@ export default defineConfig({
         preserveModules: true,
         preserveModulesRoot: "src",
         entryFileNames: "[name].js",
-        // Componentes interativos precisam disso no App Router do Next.js.
-        banner: '"use client";',
       },
     },
     sourcemap: true,

@@ -1,5 +1,18 @@
 # @vante/ui
 
+## 0.1.1
+
+### Patch Changes
+
+- Compatibilidade com Next.js App Router e TypeScript 6:
+  
+  - Só o `SiteHeader` é Client Component (`"use client"`). Os demais componentes
+    funcionam em Server Components, o que permite passar o `<Link>` do Next.js
+    em `as` (ex.: `<CaseCard as={Link}>`).
+  - Tipos para `@vante/ui/styles.css` e `@vante/ui/tokens.css`, evitando erro no
+    import do CSS em projetos sem declaração de módulos `.css`.
+  - Remove a margem padrão do `<body>`.
+
 ## 0.1.0
 
 ### Minor Changes
