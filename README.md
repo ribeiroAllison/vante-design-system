@@ -10,7 +10,7 @@ Funciona em projetos **Vite** e **Next.js** (App Router e Pages Router), com Rea
 1. Configure o feed no `.npmrc` do projeto:
 
    ```
-   @vante:registry=https://pkgs.dev.azure.com/peersconsulting/Vante/_packaging/<FEED>/npm/registry/
+   @vante:registry=https://pkgs.dev.azure.com/peersconsulting/Vante/_packaging/vante-packages/npm/registry/
    ```
 
    Na máquina local, autentique com `npx vsts-npm-auth -config .npmrc` (Windows) ou

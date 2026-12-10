@@ -2,8 +2,8 @@
 # - Em todo PR: typecheck, testes das stories (incluindo acessibilidade) e build.
 # - Na main: publica no feed do Azure Artifacts quando houver versão nova.
 #
-# Antes de usar: troque <FEED> pelo nome do feed e dê permissão de
-# "Contributor" no feed para o "Project Collection Build Service".
+# Feed: vante-packages (Azure Artifacts, projeto Vante).
+# O "Vante Build Service" tem permissão de Contributor no feed.
 
 trigger:
   branches:
